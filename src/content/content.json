@@ -1,0 +1,3147 @@
+{
+ "site": {
+  "name": "Auras Production",
+  "tagline": "A software studio for apps, games, websites, AI and business systems.",
+  "logo": {
+   "id": 1,
+   "url": "/media/library/auras-production-logo.png",
+   "alt": "Auras Production",
+   "caption": "",
+   "width": 906,
+   "height": 1141
+  },
+  "logo_mark": {
+   "id": 2,
+   "url": "/media/library/auras-mark.png",
+   "alt": "Auras Production",
+   "caption": "",
+   "width": 512,
+   "height": 512
+  },
+  "favicon": {
+   "id": 3,
+   "url": "/media/library/auras-favicon.png",
+   "alt": "",
+   "caption": "",
+   "width": 64,
+   "height": 64
+  },
+  "header_logo_style": "mark_and_name",
+  "accent_color": "#5B3FD3",
+  "contact": {
+   "email": "aurasproduction@gmail.com",
+   "phone": "",
+   "location": ""
+  },
+  "social": [],
+  "header_cta": {
+   "label": "Start a project",
+   "href": "/contact"
+  },
+  "footer": {
+   "blurb": "Auras Production designs and builds Android and iOS apps, Android games, websites, SaaS products, ERP systems, AI chatbots, RAG systems and automations, custom software and browser extensions.",
+   "note": "© Auras Production. All rights reserved."
+  },
+  "cta": {
+   "heading": "Ready to talk about your project?",
+   "body": "Tell us what you are building and where you are stuck. We will reply with questions and a sensible next step — no obligation.",
+   "button": {
+    "label": "Start a project",
+    "href": "/contact"
+   }
+  },
+  "seo": {
+   "title": "Auras Production — Software studio",
+   "description": "Software studio building Android and iOS apps, Android games, websites, SaaS, ERP, AI chatbots, RAG systems, automations and browser extensions.",
+   "image": {
+    "id": 4,
+    "url": "/media/library/illustration-hero.png",
+    "alt": "Illustration of a web dashboard with a bar chart next to a phone showing a mobile app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   }
+  },
+  "navigation": {
+   "header": [
+    {
+     "label": "Services",
+     "href": "/services",
+     "new_tab": false
+    },
+    {
+     "label": "Work",
+     "href": "/work",
+     "new_tab": false
+    },
+    {
+     "label": "Products",
+     "href": "/products",
+     "new_tab": false
+    },
+    {
+     "label": "About",
+     "href": "/about",
+     "new_tab": false
+    }
+   ],
+   "footer": [
+    {
+     "label": "Services",
+     "href": "/services",
+     "new_tab": false
+    },
+    {
+     "label": "Work",
+     "href": "/work",
+     "new_tab": false
+    },
+    {
+     "label": "Products",
+     "href": "/products",
+     "new_tab": false
+    },
+    {
+     "label": "About",
+     "href": "/about",
+     "new_tab": false
+    },
+    {
+     "label": "Contact",
+     "href": "/contact",
+     "new_tab": false
+    }
+   ],
+   "legal": []
+  },
+  "contact_form": {
+   "services": [
+    {
+     "slug": "android-ios-apps",
+     "title": "Android & iOS apps",
+     "path": "/services/android-ios-apps"
+    },
+    {
+     "slug": "ai-chatbots-automation",
+     "title": "AI chatbots, RAG & automation",
+     "path": "/services/ai-chatbots-automation"
+    },
+    {
+     "slug": "android-games",
+     "title": "Android games",
+     "path": "/services/android-games"
+    },
+    {
+     "slug": "saas-products",
+     "title": "SaaS products",
+     "path": "/services/saas-products"
+    },
+    {
+     "slug": "websites",
+     "title": "Websites",
+     "path": "/services/websites"
+    },
+    {
+     "slug": "erp-solutions",
+     "title": "ERP solutions",
+     "path": "/services/erp-solutions"
+    },
+    {
+     "slug": "custom-software",
+     "title": "Custom software",
+     "path": "/services/custom-software"
+    },
+    {
+     "slug": "browser-extensions",
+     "title": "Browser extensions",
+     "path": "/services/browser-extensions"
+    }
+   ],
+   "budgets": [
+    "Under $5,000",
+    "$5,000 – $15,000",
+    "$15,000 – $50,000",
+    "$50,000 or more",
+    "Not sure yet"
+   ],
+   "success_message": "Thanks — your message is in. We read every inquiry and will reply by email with next steps."
+  }
+ },
+ "pages": {
+  "about": {
+   "type": "page",
+   "id": 5,
+   "title": "About",
+   "slug": "about",
+   "path": "/about",
+   "system_key": "about",
+   "summary": "Auras Production is a software studio building apps, games, SaaS products and business systems.",
+   "seo": {
+    "title": "About",
+    "description": "Auras Production is a software studio building apps, games, SaaS products and business systems.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 14,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "About the studio",
+     "heading": "A studio built around shipping useful software",
+     "body": "<p>Auras Production designs and builds software across mobile, web and the browser: apps, games, SaaS products, ERP systems, custom tools and extensions. We take on a small number of projects at a time so each one gets real attention.</p>",
+     "image": null,
+     "primary": {
+      "label": "Start a project",
+      "href": "/contact"
+     },
+     "secondary": null,
+     "tags": []
+    },
+    {
+     "id": 15,
+     "kind": "rich_text",
+     "tone": "default",
+     "eyebrow": "What we care about",
+     "heading": "Software that keeps working after launch day",
+     "body": "<p>Launching is the beginning. We make decisions — architecture, dependencies, analytics, documentation — with the next year of the product in mind, not just the release date.</p><p>We prefer plain explanations over jargon, working builds over slide decks, and honest estimates over optimistic ones.</p>"
+    },
+    {
+     "id": 16,
+     "kind": "feature_grid",
+     "tone": "tinted",
+     "eyebrow": "Process",
+     "heading": "How a project runs",
+     "body": "<p>Every project is different, but most follow the same five steps.</p>",
+     "items": [
+      {
+       "title": "1. Discover",
+       "text": "Understand the problem, the people and the constraints. Agree what success looks like.",
+       "link": null
+      },
+      {
+       "title": "2. Design",
+       "text": "Map the key journeys, prototype them and test with real users or stakeholders.",
+       "link": null
+      },
+      {
+       "title": "3. Build",
+       "text": "Develop in short cycles with regular, installable builds you can try.",
+       "link": null
+      },
+      {
+       "title": "4. Launch",
+       "text": "Prepare stores, infrastructure and monitoring, then release in stages.",
+       "link": null
+      },
+      {
+       "title": "5. Improve",
+       "text": "Fix what real use reveals and plan the next set of improvements.",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "kind": "cta",
+     "tone": "ink",
+     "eyebrow": "",
+     "heading": "Let us hear about your project",
+     "body": "",
+     "primary": {
+      "label": "Start a conversation",
+      "href": "/contact"
+     },
+     "secondary": null
+    }
+   ]
+  },
+  "contact": {
+   "type": "page",
+   "id": 6,
+   "title": "Contact",
+   "slug": "contact",
+   "path": "/contact",
+   "system_key": "contact",
+   "summary": "Tell Auras Production about your app, game, SaaS product, ERP system or custom software project.",
+   "seo": {
+    "title": "Contact",
+    "description": "Tell Auras Production about your app, game, SaaS product, ERP system or custom software project.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 19,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "Contact",
+     "heading": "Tell us what you are building",
+     "body": "<p>Share as much or as little as you know — an idea, a problem, a deadline. We will reply by email with questions and a suggested next step.</p>",
+     "image": null,
+     "primary": null,
+     "secondary": null,
+     "tags": []
+    },
+    {
+     "id": 20,
+     "kind": "feature_grid",
+     "tone": "default",
+     "eyebrow": "What happens next",
+     "heading": "After you send the form",
+     "body": "",
+     "items": [
+      {
+       "title": "We read it",
+       "text": "Every inquiry is read by someone who builds software.",
+       "link": null
+      },
+      {
+       "title": "We reply by email",
+       "text": "Usually with a few questions to understand the project better.",
+       "link": null
+      },
+      {
+       "title": "We talk it through",
+       "text": "If it is a fit, a short call to discuss scope, timing and budget.",
+       "link": null
+      }
+     ]
+    }
+   ]
+  },
+  "home": {
+   "type": "page",
+   "id": 1,
+   "title": "Home",
+   "slug": "home",
+   "path": "/",
+   "system_key": "home",
+   "summary": "Auras Production is a software studio building Android and iOS apps, Android games, SaaS products, ERP solutions, custom software and browser extensions.",
+   "seo": {
+    "title": "Home",
+    "description": "Auras Production is a software studio building Android and iOS apps, Android games, SaaS products, ERP solutions, custom software and browser extensions.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 1,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "Software studio",
+     "heading": "We design and build software people come back to.",
+     "body": "<p>Auras Production builds mobile apps and games, websites and SaaS products, ERP systems, AI chatbots, RAG systems and automations, and browser extensions — from the first sketch to launch and the updates that follow.</p>",
+     "image": {
+      "id": 4,
+      "url": "/media/library/illustration-hero.png",
+      "alt": "Illustration of a web dashboard with a bar chart next to a phone showing a mobile app.",
+      "caption": "",
+      "width": 1600,
+      "height": 1100
+     },
+     "primary": {
+      "label": "Start a project",
+      "href": "/contact"
+     },
+     "secondary": {
+      "label": "See our work",
+      "href": "/work"
+     },
+     "tags": [
+      "Android apps",
+      "iOS apps",
+      "Android games",
+      "Websites",
+      "SaaS",
+      "ERP",
+      "AI chatbots",
+      "RAG systems",
+      "Automations",
+      "Browser extensions"
+     ]
+    },
+    {
+     "id": 2,
+     "kind": "featured_services",
+     "tone": "default",
+     "eyebrow": "What we build",
+     "heading": "From mobile apps to AI, under one roof",
+     "body": "<p>Pick the closest match — most projects touch more than one.</p>",
+     "primary": {
+      "label": "All services",
+      "href": "/services"
+     },
+     "entries": [
+      {
+       "type": "service",
+       "id": 1,
+       "title": "Android & iOS apps",
+       "slug": "android-ios-apps",
+       "path": "/services/android-ios-apps",
+       "summary": "Native and cross-platform mobile apps — designed for real devices, built for the app stores and looked after once they are live.",
+       "image": {
+        "id": 5,
+        "url": "/media/library/illustration-mobile.png",
+        "alt": "Illustration of two phones showing a mobile app's home screen.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "android-apps",
+        "ios-apps"
+       ],
+       "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Swift",
+        "SwiftUI",
+        "Flutter",
+        "React Native",
+        "Firebase"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 7,
+       "title": "AI chatbots, RAG & automation",
+       "slug": "ai-chatbots-automation",
+       "path": "/services/ai-chatbots-automation",
+       "summary": "AI chatbots and assistants that answer from your own documents, plus automations that take repetitive work off your team's plate.",
+       "image": {
+        "id": 11,
+        "url": "/media/library/illustration-ai.png",
+        "alt": "Illustration of a chat window where an AI assistant answers with suggested sources.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "ai-automation"
+       ],
+       "technologies": [
+        "Python",
+        "OpenAI and Anthropic APIs",
+        "open-source models",
+        "vector databases",
+        "n8n",
+        "Django"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 2,
+       "title": "Android games",
+       "slug": "android-games",
+       "path": "/services/android-games",
+       "summary": "Casual and mid-core Android games with tight controls, readable art and the plumbing a live game needs.",
+       "image": {
+        "id": 6,
+        "url": "/media/library/illustration-game.png",
+        "alt": "Illustration of a phone showing a colourful mobile game with a progress bar.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "android-games"
+       ],
+       "technologies": [
+        "Unity",
+        "C#",
+        "Godot",
+        "Google Play Games Services",
+        "Firebase"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 3,
+       "title": "SaaS products",
+       "slug": "saas-products",
+       "path": "/services/saas-products",
+       "summary": "Web applications people subscribe to: sign-up, billing, dashboards and the admin tools that keep a SaaS business running.",
+       "image": {
+        "id": 7,
+        "url": "/media/library/illustration-saas.png",
+        "alt": "Illustration of a SaaS web dashboard with summary cards and a bar chart.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "saas"
+       ],
+       "technologies": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Stripe"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 8,
+       "title": "Websites",
+       "slug": "websites",
+       "path": "/services/websites",
+       "summary": "Fast, well-designed websites for businesses — easy to update, found by search engines and built to turn visitors into enquiries.",
+       "image": {
+        "id": 12,
+        "url": "/media/library/illustration-website.png",
+        "alt": "Illustration of a business website with a headline, a button and feature cards.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "websites"
+       ],
+       "technologies": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "Django",
+        "WordPress",
+        "Shopify"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 4,
+       "title": "ERP solutions",
+       "slug": "erp-solutions",
+       "path": "/services/erp-solutions",
+       "summary": "Inventory, sales, purchasing, HR and accounting workflows shaped around how your business actually operates.",
+       "image": {
+        "id": 8,
+        "url": "/media/library/illustration-erp.png",
+        "alt": "Illustration of a business system showing a table of records with status labels.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "erp"
+       ],
+       "technologies": [
+        "Python",
+        "Django",
+        "Odoo",
+        "PostgreSQL",
+        "REST APIs"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 5,
+       "title": "Custom software",
+       "slug": "custom-software",
+       "path": "/services/custom-software",
+       "summary": "Internal tools, integrations and automation for the problems off-the-shelf products do not fit.",
+       "image": {
+        "id": 9,
+        "url": "/media/library/illustration-custom.png",
+        "alt": "Illustration of a code editor next to a phone running an app.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "custom-software"
+       ],
+       "technologies": [
+        "Python",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Docker"
+       ]
+      },
+      {
+       "type": "service",
+       "id": 6,
+       "title": "Browser extensions",
+       "slug": "browser-extensions",
+       "path": "/services/browser-extensions",
+       "summary": "Chrome, Firefox and Edge extensions that add focused features to the browser people already work in.",
+       "image": {
+        "id": 10,
+        "url": "/media/library/illustration-extension.png",
+        "alt": "Illustration of a browser with an extension popup open over the page.",
+        "caption": "",
+        "width": 1600,
+        "height": 1100
+       },
+       "categories": [
+        "browser-extensions"
+       ],
+       "technologies": [
+        "TypeScript",
+        "Manifest V3",
+        "WebExtensions API",
+        "React"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "kind": "featured_products",
+     "tone": "default",
+     "eyebrow": "Our games & tools",
+     "heading": "Games and tools we have built",
+     "body": "<p>Learning games for young children, board-game classics for families, and a browser extension that checks images for signs of AI.</p>",
+     "primary": {
+      "label": "See all products",
+      "href": "/products"
+     },
+     "entries": [
+      {
+       "type": "product",
+       "id": 1,
+       "title": "Ludo Blitz",
+       "slug": "ludo-blitz",
+       "path": "/products/ludo-blitz",
+       "summary": "Ludo for one to four players, against smart bots or friends on one phone, with a power-up Blitz mode.",
+       "image": {
+        "id": 14,
+        "url": "/media/library/ludo-blitz-cover.png",
+        "alt": "Ludo Blitz app icon beside screens from the app.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 13,
+        "url": "/media/library/ludo-blitz-icon.png",
+        "alt": "Ludo Blitz icon",
+        "caption": "",
+        "width": 512,
+        "height": 512
+       },
+       "tagline": "Classic Ludo, plus a faster Blitz mode.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Android games",
+         "slug": "android-games",
+         "description": ""
+        },
+        {
+         "name": "Board & card games",
+         "slug": "board-games",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Android"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      },
+      {
+       "type": "product",
+       "id": 2,
+       "title": "Bright Chess",
+       "slug": "bright-chess",
+       "path": "/products/bright-chess",
+       "summary": "A friendly chess game with bot opponents that have their own personalities, from first-timer to deep thinker.",
+       "image": {
+        "id": 19,
+        "url": "/media/library/bright-chess-cover.png",
+        "alt": "Bright Chess app icon.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 18,
+        "url": "/media/library/bright-chess-icon.png",
+        "alt": "Bright Chess icon",
+        "caption": "",
+        "width": 512,
+        "height": 512
+       },
+       "tagline": "Chess with personality.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Android games",
+         "slug": "android-games",
+         "description": ""
+        },
+        {
+         "name": "Board & card games",
+         "slug": "board-games",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Android"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      },
+      {
+       "type": "product",
+       "id": 3,
+       "title": "Globe Tycoon",
+       "slug": "globe-tycoon",
+       "path": "/products/globe-tycoon",
+       "summary": "A property-trading board game set in world cities, with airlines, surprise cards and bot players.",
+       "image": {
+        "id": 21,
+        "url": "/media/library/globe-tycoon-cover.png",
+        "alt": "Globe Tycoon app icon.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 20,
+        "url": "/media/library/globe-tycoon-icon.png",
+        "alt": "Globe Tycoon icon",
+        "caption": "",
+        "width": 512,
+        "height": 512
+       },
+       "tagline": "Buy the world, one city at a time.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Android games",
+         "slug": "android-games",
+         "description": ""
+        },
+        {
+         "name": "Board & card games",
+         "slug": "board-games",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Android"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      },
+      {
+       "type": "product",
+       "id": 4,
+       "title": "Pause & Verify",
+       "slug": "pause-and-verify",
+       "path": "/products/pause-and-verify",
+       "summary": "A Chrome extension that checks Facebook images and videos for signs of AI generation, on your own device, before you share.",
+       "image": {
+        "id": 23,
+        "url": "/media/library/pause-and-verify-cover.png",
+        "alt": "Pause & Verify app icon beside screens from the app.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 22,
+        "url": "/media/library/pause-and-verify-icon.png",
+        "alt": "Pause & Verify icon",
+        "caption": "",
+        "width": 128,
+        "height": 128
+       },
+       "tagline": "Check before you share.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Browser extensions",
+         "slug": "browser-extensions",
+         "description": ""
+        },
+        {
+         "name": "AI & automation",
+         "slug": "ai-automation",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Chrome"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      },
+      {
+       "type": "product",
+       "id": 5,
+       "title": "Pop & Learn",
+       "slug": "pop-and-learn",
+       "path": "/products/pop-and-learn",
+       "summary": "A balloon-popping learning game for young children, with spoken prompts and five game modes.",
+       "image": {
+        "id": 27,
+        "url": "/media/library/pop-and-learn-cover.png",
+        "alt": "Pop & Learn app icon beside screens from the app.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 26,
+        "url": "/media/library/pop-and-learn-icon.png",
+        "alt": "Pop & Learn icon",
+        "caption": "",
+        "width": 512,
+        "height": 512
+       },
+       "tagline": "Pop balloons, learn colours, shapes, numbers and letters.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Android games",
+         "slug": "android-games",
+         "description": ""
+        },
+        {
+         "name": "Kids & learning",
+         "slug": "kids-learning",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Android"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      },
+      {
+       "type": "product",
+       "id": 6,
+       "title": "Hungry Monsters",
+       "slug": "hungry-monsters",
+       "path": "/products/hungry-monsters",
+       "summary": "A drag-and-feed learning game where children sort snacks by colour, shape, count and size.",
+       "image": {
+        "id": 32,
+        "url": "/media/library/hungry-monsters-cover.png",
+        "alt": "Hungry Monsters app icon beside screens from the app.",
+        "caption": "",
+        "width": 1600,
+        "height": 1000
+       },
+       "icon": {
+        "id": 31,
+        "url": "/media/library/hungry-monsters-icon.png",
+        "alt": "Hungry Monsters icon",
+        "caption": "",
+        "width": 512,
+        "height": 512
+       },
+       "tagline": "Feed the monsters, learn as you play.",
+       "is_concept": false,
+       "categories": [
+        {
+         "name": "Android games",
+         "slug": "android-games",
+         "description": ""
+        },
+        {
+         "name": "Kids & learning",
+         "slug": "kids-learning",
+         "description": ""
+        }
+       ],
+       "platforms": [
+        "Android"
+       ],
+       "status": "coming_soon",
+       "status_label": "Coming soon"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "kind": "image_text",
+     "tone": "default",
+     "eyebrow": "How we work",
+     "heading": "Small team, short loops, working software early",
+     "body": "<p>We start by understanding the problem and the people who have it. Then we work in short cycles: you see real, installable builds early and often, instead of waiting months for a big reveal.</p><p>Design and engineering sit together, so decisions about what to build and how to build it are made in the same conversation.</p>",
+     "image": {
+      "id": 9,
+      "url": "/media/library/illustration-custom.png",
+      "alt": "Illustration of a code editor next to a phone running an app.",
+      "caption": "",
+      "width": 1600,
+      "height": 1100
+     },
+     "image_position": "left",
+     "primary": {
+      "label": "About the studio",
+      "href": "/about"
+     }
+    },
+    {
+     "id": 6,
+     "kind": "feature_grid",
+     "tone": "default",
+     "eyebrow": "Working together",
+     "heading": "What you can expect",
+     "body": "",
+     "items": [
+      {
+       "title": "Design and engineering together",
+       "text": "The people designing your product are the people building it.",
+       "link": null
+      },
+      {
+       "title": "Clear scope and plain updates",
+       "text": "You always know what is being built, what is next and what it affects.",
+       "link": null
+      },
+      {
+       "title": "Built to be maintained",
+       "text": "Readable code, documentation and handover notes, whoever maintains it next.",
+       "link": null
+      },
+      {
+       "title": "Help through launch",
+       "text": "Store submissions, deployment and the first round of real-world fixes.",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "kind": "faq",
+     "tone": "tinted",
+     "eyebrow": "FAQ",
+     "heading": "Common questions",
+     "body": "",
+     "entries": [
+      {
+       "id": 1,
+       "question": "Can you build an AI chatbot that answers from our own documents?",
+       "answer": "<p>Yes. We build retrieval-augmented generation (RAG) systems that answer from your documents and data, show the sources they used, and hand the conversation to a person when they are not confident.</p>"
+      },
+      {
+       "id": 2,
+       "question": "What happens after I send an inquiry?",
+       "answer": "<p>We read every message and reply by email with follow-up questions. If it looks like a good fit, we suggest a short call to talk through goals, constraints and timing before preparing an estimate.</p>"
+      },
+      {
+       "id": 3,
+       "question": "What do you need from me to get started?",
+       "answer": "<p>A description of the problem, who it is for, and any deadlines or constraints. Designs, documents and access to existing systems help, but they are not required for a first conversation.</p>"
+      },
+      {
+       "id": 4,
+       "question": "Can you take over an existing app or codebase?",
+       "answer": "<p>Yes. We start with a review of the code, infrastructure and open issues, then recommend whether to continue, refactor or rebuild specific parts — and explain why.</p>"
+      },
+      {
+       "id": 5,
+       "question": "Do you build for Android and iOS at the same time?",
+       "answer": "<p>We can. Depending on the product we recommend separate native apps or one cross-platform codebase, and explain the trade-offs in cost, performance and maintenance.</p>"
+      },
+      {
+       "id": 6,
+       "question": "Do you help after launch?",
+       "answer": "<p>We can stay on for updates, store releases, monitoring and new features. Support arrangements are agreed per project.</p>"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "kind": "cta",
+     "tone": "ink",
+     "eyebrow": "Start a conversation",
+     "heading": "Have something in mind?",
+     "body": "<p>Tell us about the product, the problem or the deadline. We will reply with questions, options and a sensible next step.</p>",
+     "primary": {
+      "label": "Start a project",
+      "href": "/contact"
+     },
+     "secondary": {
+      "label": "Explore services",
+      "href": "/services"
+     }
+    }
+   ]
+  },
+  "products": {
+   "type": "page",
+   "id": 4,
+   "title": "Products",
+   "slug": "products",
+   "path": "/products",
+   "system_key": "products",
+   "summary": "Apps and tools designed, built and run by Auras Production.",
+   "seo": {
+    "title": "Products",
+    "description": "Apps and tools designed, built and run by Auras Production.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 13,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "Products",
+     "heading": "Games and tools made in the studio",
+     "body": "<p>Alongside client work we build our own Android games and browser tools. Each page lists the features, platforms and screenshots.</p>",
+     "image": null,
+     "primary": null,
+     "secondary": null,
+     "tags": []
+    }
+   ]
+  },
+  "services": {
+   "type": "page",
+   "id": 2,
+   "title": "Services",
+   "slug": "services",
+   "path": "/services",
+   "system_key": "services",
+   "summary": "Mobile apps, Android games, SaaS products, ERP solutions, custom software and browser extensions.",
+   "seo": {
+    "title": "Services",
+    "description": "Mobile apps, Android games, SaaS products, ERP solutions, custom software and browser extensions.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 9,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "Services",
+     "heading": "Software for phones, browsers and the business behind them",
+     "body": "<p>Each page explains what we build, how a project usually runs and the tools we tend to use.</p>",
+     "image": null,
+     "primary": {
+      "label": "Start a project",
+      "href": "/contact"
+     },
+     "secondary": null,
+     "tags": []
+    },
+    {
+     "id": 10,
+     "kind": "cta",
+     "tone": "ink",
+     "eyebrow": "",
+     "heading": "Not sure which service fits?",
+     "body": "<p>Describe the problem instead. We will tell you how we would approach it.</p>",
+     "primary": {
+      "label": "Describe your project",
+      "href": "/contact"
+     },
+     "secondary": null
+    }
+   ]
+  },
+  "work": {
+   "type": "page",
+   "id": 3,
+   "title": "Work",
+   "slug": "work",
+   "path": "/work",
+   "system_key": "work",
+   "summary": "Case studies and concept work from Auras Production.",
+   "seo": {
+    "title": "Work",
+    "description": "Case studies and concept work from Auras Production.",
+    "image": null,
+    "noindex": false
+   },
+   "sections": [
+    {
+     "id": 11,
+     "kind": "hero",
+     "tone": "default",
+     "eyebrow": "Work",
+     "heading": "Problems, approaches and what we delivered",
+     "body": "<p>Filter by the kind of product you are planning. Concept pieces are self-initiated explorations and are labelled as such.</p>",
+     "image": null,
+     "primary": null,
+     "secondary": null,
+     "tags": []
+    },
+    {
+     "id": 12,
+     "kind": "cta",
+     "tone": "ink",
+     "eyebrow": "",
+     "heading": "Want something like this?",
+     "body": "<p>Tell us what you are building and we will share how we would approach it.</p>",
+     "primary": {
+      "label": "Start a project",
+      "href": "/contact"
+     },
+     "secondary": null
+    }
+   ]
+  }
+ },
+ "services": {
+  "android-ios-apps": {
+   "type": "service",
+   "id": 1,
+   "title": "Android & iOS apps",
+   "slug": "android-ios-apps",
+   "path": "/services/android-ios-apps",
+   "summary": "Native and cross-platform mobile apps — designed for real devices, built for the app stores and looked after once they are live.",
+   "image": {
+    "id": 5,
+    "url": "/media/library/illustration-mobile.png",
+    "alt": "Illustration of two phones showing a mobile app's home screen.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>A good mobile app feels obvious to use, survives a weak connection and gets through store review without surprises. We design and build apps for Android and iOS for consumers, for teams in the field and for businesses that need a companion to an existing web product.</p><p>We recommend native (Kotlin and Swift) or cross-platform (Flutter or React Native) based on what your product needs — device features, performance, budget and who will maintain it — and explain the trade-offs before any code is written.</p>",
+   "approach": "<p>We map the few journeys that matter most, prototype them on real devices and test early. Builds go to you through TestFlight and Play internal testing from the first weeks of development, so feedback arrives while it is still cheap to act on.</p><p>Before launch we prepare store listings, privacy disclosures and a release checklist, and agree how updates will be shipped afterwards.</p>",
+   "technologies": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Swift",
+    "SwiftUI",
+    "Flutter",
+    "React Native",
+    "Firebase"
+   ],
+   "capabilities": [
+    {
+     "title": "Native Android and iOS",
+     "text": "Kotlin and Swift when performance, platform features or polish matter most."
+    },
+    {
+     "title": "Cross-platform apps",
+     "text": "One Flutter or React Native codebase when you need both stores on one budget."
+    },
+    {
+     "title": "Offline-first and sync",
+     "text": "Apps that keep working on poor connections and sync safely when back online."
+    },
+    {
+     "title": "Store launch and updates",
+     "text": "Listings, review guidelines, staged rollouts and a release routine after launch."
+    }
+   ],
+   "categories": [
+    "android-apps",
+    "ios-apps"
+   ],
+   "faqs": [
+    {
+     "id": 4,
+     "question": "Can you take over an existing app or codebase?",
+     "answer": "<p>Yes. We start with a review of the code, infrastructure and open issues, then recommend whether to continue, refactor or rebuild specific parts — and explain why.</p>"
+    },
+    {
+     "id": 5,
+     "question": "Do you build for Android and iOS at the same time?",
+     "answer": "<p>We can. Depending on the product we recommend separate native apps or one cross-platform codebase, and explain the trade-offs in cost, performance and maintenance.</p>"
+    }
+   ],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 10,
+   "seo": {
+    "title": "Android & iOS apps",
+    "description": "Native and cross-platform mobile apps — designed for real devices, built for the app stores and looked after once they are live.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "ai-chatbots-automation": {
+   "type": "service",
+   "id": 7,
+   "title": "AI chatbots, RAG & automation",
+   "slug": "ai-chatbots-automation",
+   "path": "/services/ai-chatbots-automation",
+   "summary": "AI chatbots and assistants that answer from your own documents, plus automations that take repetitive work off your team's plate.",
+   "image": {
+    "id": 11,
+    "url": "/media/library/illustration-ai.png",
+    "alt": "Illustration of a chat window where an AI assistant answers with suggested sources.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>Large language models are useful when they are connected to the right information and the right systems. We build chatbots for websites, support and internal helpdesks, retrieval-augmented generation (RAG) systems that answer from your documents and data, and automations that move information between the tools you already use.</p><p>We design for the failure cases too: answers show their sources, uncertain questions go to a person, and sensitive data stays where it should.</p>",
+   "approach": "<p>We start with real questions and real documents, build a small working prototype, and measure how often it gets the answer right before anything goes live. From there we connect it to your website, messaging channels or internal tools and keep evaluating as content changes.</p>",
+   "technologies": [
+    "Python",
+    "OpenAI and Anthropic APIs",
+    "open-source models",
+    "vector databases",
+    "n8n",
+    "Django"
+   ],
+   "capabilities": [
+    {
+     "title": "AI chatbots and assistants",
+     "text": "Website chat, customer support and internal helpdesk assistants."
+    },
+    {
+     "title": "RAG systems",
+     "text": "Answers grounded in your documents, knowledge base and databases — with sources."
+    },
+    {
+     "title": "Workflow automation",
+     "text": "Connect email, CRMs, spreadsheets and APIs so routine work runs itself."
+    },
+    {
+     "title": "Evaluation and guardrails",
+     "text": "Test sets, monitoring, human hand-off and data-privacy controls."
+    }
+   ],
+   "categories": [
+    "ai-automation"
+   ],
+   "faqs": [
+    {
+     "id": 1,
+     "question": "Can you build an AI chatbot that answers from our own documents?",
+     "answer": "<p>Yes. We build retrieval-augmented generation (RAG) systems that answer from your documents and data, show the sources they used, and hand the conversation to a person when they are not confident.</p>"
+    }
+   ],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 15,
+   "seo": {
+    "title": "AI chatbots, RAG & automation",
+    "description": "AI chatbots and assistants that answer from your own documents, plus automations that take repetitive work off your team's plate.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "android-games": {
+   "type": "service",
+   "id": 2,
+   "title": "Android games",
+   "slug": "android-games",
+   "path": "/services/android-games",
+   "summary": "Casual and mid-core Android games with tight controls, readable art and the plumbing a live game needs.",
+   "image": {
+    "id": 6,
+    "url": "/media/library/illustration-game.png",
+    "alt": "Illustration of a phone showing a colourful mobile game with a progress bar.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>Games live or die on feel. We prototype the core loop first — the thing players do every few seconds — and only build content around it once it is fun on a phone in your hand.</p><p>Beyond gameplay we handle what a released game needs: saves, settings, accessibility options, performance on mid-range devices, ads or in-app purchases where appropriate, and analytics that tell you where players drop off.</p>",
+   "approach": "<p>Short playable milestones: a grey-box prototype, a vertical slice with final art direction, then content production and tuning. Each milestone ships as an installable build so you can play it, not just read about it.</p>",
+   "technologies": [
+    "Unity",
+    "C#",
+    "Godot",
+    "Google Play Games Services",
+    "Firebase"
+   ],
+   "capabilities": [
+    {
+     "title": "Prototyping and game design",
+     "text": "Core loops, progression and difficulty tuning tested on real devices."
+    },
+    {
+     "title": "2D and 3D production",
+     "text": "Art direction, animation, UI and audio integration for mobile screens."
+    },
+    {
+     "title": "Monetisation and analytics",
+     "text": "Rewarded ads, in-app purchases and event tracking, designed to stay fair to players."
+    },
+    {
+     "title": "Release and live updates",
+     "text": "Play Store listing, pre-launch reports and content updates after launch."
+    }
+   ],
+   "categories": [
+    "android-games"
+   ],
+   "faqs": [],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 20,
+   "seo": {
+    "title": "Android games",
+    "description": "Casual and mid-core Android games with tight controls, readable art and the plumbing a live game needs.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "saas-products": {
+   "type": "service",
+   "id": 3,
+   "title": "SaaS products",
+   "slug": "saas-products",
+   "path": "/services/saas-products",
+   "summary": "Web applications people subscribe to: sign-up, billing, dashboards and the admin tools that keep a SaaS business running.",
+   "image": {
+    "id": 7,
+    "url": "/media/library/illustration-saas.png",
+    "alt": "Illustration of a SaaS web dashboard with summary cards and a bar chart.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>We help founders and product teams take a SaaS idea from first version to a product customers pay for — and keep paying for. That means the visible product and the less glamorous parts: accounts and permissions, subscriptions, emails, audit trails and the internal admin your team will use daily.</p>",
+   "approach": "<p>We define the smallest version that proves the product works for a real customer, design it, and build it on a stack that will not need replacing in a year. Releases are continuous and every environment is reproducible, so the product can keep growing after the first launch.</p>",
+   "technologies": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Python",
+    "Django",
+    "PostgreSQL",
+    "Stripe"
+   ],
+   "capabilities": [
+    {
+     "title": "MVP to version one",
+     "text": "Scope, design and build the first version customers can actually pay for."
+    },
+    {
+     "title": "Multi-tenant architecture",
+     "text": "Organisations, roles and data separation designed in from the start."
+    },
+    {
+     "title": "Billing and subscriptions",
+     "text": "Plans, trials, invoices and payment integration with providers such as Stripe."
+    },
+    {
+     "title": "Admin and reporting",
+     "text": "Internal tools, dashboards and exports for the team running the product."
+    }
+   ],
+   "categories": [
+    "saas"
+   ],
+   "faqs": [],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 30,
+   "seo": {
+    "title": "SaaS products",
+    "description": "Web applications people subscribe to: sign-up, billing, dashboards and the admin tools that keep a SaaS business running.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "websites": {
+   "type": "service",
+   "id": 8,
+   "title": "Websites",
+   "slug": "websites",
+   "path": "/services/websites",
+   "summary": "Fast, well-designed websites for businesses — easy to update, found by search engines and built to turn visitors into enquiries.",
+   "image": {
+    "id": 12,
+    "url": "/media/library/illustration-website.png",
+    "alt": "Illustration of a business website with a headline, a button and feature cards.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>Your website is often the first conversation a customer has with you. We design and build company sites, landing pages and online stores that load quickly, read well on phones and give your team a simple way to update content without a developer.</p>",
+   "approach": "<p>We agree on the goals of the site and the pages it needs, design the key templates, then build with a content management system so you can edit text, images and pages yourself. Launch includes hosting, analytics, search basics and a handover session.</p>",
+   "technologies": [
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Django",
+    "WordPress",
+    "Shopify"
+   ],
+   "capabilities": [
+    {
+     "title": "Company and marketing websites",
+     "text": "Clear structure, strong design and copy that explains what you do."
+    },
+    {
+     "title": "Content management",
+     "text": "Edit pages, images and posts yourself, with drafts and previews."
+    },
+    {
+     "title": "Online stores",
+     "text": "Product catalogues, checkout and payments on platforms that suit your size."
+    },
+    {
+     "title": "Speed, SEO and hosting",
+     "text": "Fast pages, search-friendly markup, secure hosting and backups."
+    }
+   ],
+   "categories": [
+    "websites"
+   ],
+   "faqs": [],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 35,
+   "seo": {
+    "title": "Websites",
+    "description": "Fast, well-designed websites for businesses — easy to update, found by search engines and built to turn visitors into enquiries.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "erp-solutions": {
+   "type": "service",
+   "id": 4,
+   "title": "ERP solutions",
+   "slug": "erp-solutions",
+   "path": "/services/erp-solutions",
+   "summary": "Inventory, sales, purchasing, HR and accounting workflows shaped around how your business actually operates.",
+   "image": {
+    "id": 8,
+    "url": "/media/library/illustration-erp.png",
+    "alt": "Illustration of a business system showing a table of records with status labels.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>Spreadsheets and disconnected tools work until they don't. We build and extend ERP systems so orders, stock, invoices and people live in one place with one version of the truth.</p><p>Depending on your needs that can mean customising an established platform such as Odoo, or building focused modules that integrate with the systems you already rely on.</p>",
+   "approach": "<p>We start by mapping your real processes with the people who run them, then roll out in phases — one department or workflow at a time — with data migration, training and a parallel run before anything old is switched off.</p>",
+   "technologies": [
+    "Python",
+    "Django",
+    "Odoo",
+    "PostgreSQL",
+    "REST APIs"
+   ],
+   "capabilities": [
+    {
+     "title": "Process mapping",
+     "text": "Document how work flows today and agree what the system should change."
+    },
+    {
+     "title": "Custom modules",
+     "text": "Inventory, purchasing, sales, HR, manufacturing or reporting built for your rules."
+    },
+    {
+     "title": "Integrations",
+     "text": "Connect accounting, e-commerce, payment and shipping services you already use."
+    },
+    {
+     "title": "Migration and training",
+     "text": "Move data across safely and help your team adopt the new system."
+    }
+   ],
+   "categories": [
+    "erp"
+   ],
+   "faqs": [],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 40,
+   "seo": {
+    "title": "ERP solutions",
+    "description": "Inventory, sales, purchasing, HR and accounting workflows shaped around how your business actually operates.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "custom-software": {
+   "type": "service",
+   "id": 5,
+   "title": "Custom software",
+   "slug": "custom-software",
+   "path": "/services/custom-software",
+   "summary": "Internal tools, integrations and automation for the problems off-the-shelf products do not fit.",
+   "image": {
+    "id": 9,
+    "url": "/media/library/illustration-custom.png",
+    "alt": "Illustration of a code editor next to a phone running an app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>Some problems are specific to your business: a quoting tool that knows your pricing rules, a portal for your suppliers, a script that saves someone a day each week. We build software for those gaps, sized to the problem.</p>",
+   "approach": "<p>We agree on the outcome and the constraints, build the smallest thing that solves it end to end, and iterate with the people who will use it. Everything we hand over is documented so your team — or another developer — can maintain it.</p>",
+   "technologies": [
+    "Python",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Docker"
+   ],
+   "capabilities": [
+    {
+     "title": "Internal tools and portals",
+     "text": "Web apps for staff, partners or customers built around your workflow."
+    },
+    {
+     "title": "APIs and integrations",
+     "text": "Connect systems that were never designed to talk to each other."
+    },
+    {
+     "title": "Automation",
+     "text": "Replace repetitive manual steps with reliable scheduled jobs and pipelines."
+    },
+    {
+     "title": "Modernising older systems",
+     "text": "Stabilise, document and gradually replace legacy software."
+    }
+   ],
+   "categories": [
+    "custom-software"
+   ],
+   "faqs": [
+    {
+     "id": 4,
+     "question": "Can you take over an existing app or codebase?",
+     "answer": "<p>Yes. We start with a review of the code, infrastructure and open issues, then recommend whether to continue, refactor or rebuild specific parts — and explain why.</p>"
+    }
+   ],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 50,
+   "seo": {
+    "title": "Custom software",
+    "description": "Internal tools, integrations and automation for the problems off-the-shelf products do not fit.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "browser-extensions": {
+   "type": "service",
+   "id": 6,
+   "title": "Browser extensions",
+   "slug": "browser-extensions",
+   "path": "/services/browser-extensions",
+   "summary": "Chrome, Firefox and Edge extensions that add focused features to the browser people already work in.",
+   "image": {
+    "id": 10,
+    "url": "/media/library/illustration-extension.png",
+    "alt": "Illustration of a browser with an extension popup open over the page.",
+    "caption": "",
+    "width": 1600,
+    "height": 1100
+   },
+   "overview": "<p>An extension can put your product exactly where your users already are — on the page they are reading, in the tool they use all day. We build extensions that are fast, respect user privacy and pass store review.</p>",
+   "approach": "<p>We design the smallest set of permissions the feature needs, build for Manifest V3 and test across browsers. We prepare store listings and privacy disclosures, and set up a release process so updates reach users quickly.</p>",
+   "technologies": [
+    "TypeScript",
+    "Manifest V3",
+    "WebExtensions API",
+    "React"
+   ],
+   "capabilities": [
+    {
+     "title": "Manifest V3 extensions",
+     "text": "Service workers, content scripts and popups built on the current platform."
+    },
+    {
+     "title": "Cross-browser builds",
+     "text": "One codebase packaged for Chrome, Edge and Firefox."
+    },
+    {
+     "title": "Store listing and review",
+     "text": "Permissions, privacy disclosures and listing assets prepared for approval."
+    },
+    {
+     "title": "Companion web apps",
+     "text": "Accounts, sync and settings shared between the extension and your web product."
+    }
+   ],
+   "categories": [
+    "browser-extensions"
+   ],
+   "faqs": [],
+   "related_work": [],
+   "is_featured": true,
+   "display_order": 60,
+   "seo": {
+    "title": "Browser extensions",
+    "description": "Chrome, Firefox and Edge extensions that add focused features to the browser people already work in.",
+    "image": null,
+    "noindex": false
+   }
+  }
+ },
+ "projects": {},
+ "products": {
+  "ludo-blitz": {
+   "type": "product",
+   "id": 1,
+   "title": "Ludo Blitz",
+   "slug": "ludo-blitz",
+   "path": "/products/ludo-blitz",
+   "tagline": "Classic Ludo, plus a faster Blitz mode.",
+   "summary": "Ludo for one to four players, against smart bots or friends on one phone, with a power-up Blitz mode.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 13,
+    "url": "/media/library/ludo-blitz-icon.png",
+    "alt": "Ludo Blitz icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 14,
+    "url": "/media/library/ludo-blitz-cover.png",
+    "alt": "Ludo Blitz app icon beside screens from the app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Board & card games",
+     "slug": "board-games",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Ludo Blitz keeps the rules families know and adds a <strong>Blitz mode</strong>: power squares on the track give shields that block captures, extra rolls and coins.</p><p>Play solo against one or three bots on Easy, Normal or Hard, or pass the phone between two to four players. Choose four tokens for a full game or two for a quick one, and whether a 6 or a 1-or-6 leaves the base.</p>",
+   "features": [
+    {
+     "title": "Classic and Blitz modes",
+     "text": "Traditional rules, or power squares with shields, extra rolls and coins."
+    },
+    {
+     "title": "Bots or friends",
+     "text": "One or three bots at three difficulty levels, or 2–4 players on one device."
+    },
+    {
+     "title": "House rules",
+     "text": "Full or quick games, and choose which rolls let tokens leave the base."
+    },
+    {
+     "title": "Boards and styles",
+     "text": "Unlock boards such as Midnight Neon, Ocean Breeze and Royal Gold in the shop."
+    },
+    {
+     "title": "Daily rewards and stats",
+     "text": "Come back for daily coins and track your wins and finishes."
+    }
+   ],
+   "screenshots": [
+    {
+     "image": {
+      "id": 15,
+      "url": "/media/library/ludo-blitz-screen-1.png",
+      "alt": "Screenshot of Ludo Blitz",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 16,
+      "url": "/media/library/ludo-blitz-screen-2.png",
+      "alt": "Screenshot of Ludo Blitz",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 17,
+      "url": "/media/library/ludo-blitz-screen-3.png",
+      "alt": "Screenshot of Ludo Blitz",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    }
+   ],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 10,
+   "seo": {
+    "title": "Ludo Blitz",
+    "description": "Ludo for one to four players, against smart bots or friends on one phone, with a power-up Blitz mode.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "bright-chess": {
+   "type": "product",
+   "id": 2,
+   "title": "Bright Chess",
+   "slug": "bright-chess",
+   "path": "/products/bright-chess",
+   "tagline": "Chess with personality.",
+   "summary": "A friendly chess game with bot opponents that have their own personalities, from first-timer to deep thinker.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 18,
+    "url": "/media/library/bright-chess-icon.png",
+    "alt": "Bright Chess icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 19,
+    "url": "/media/library/bright-chess-cover.png",
+    "alt": "Bright Chess app icon.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Board & card games",
+     "slug": "board-games",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Bright Chess makes chess approachable. Pick an opponent — from a bot that has just learned how the knight moves to one that calculates deep — and play with optional move hints and an advantage bar that shows who is ahead.</p><p>Two players can share one phone; the board flips after every move. Games save automatically and follow the full rules, including checkmate, threefold repetition and insufficient material.</p>",
+   "features": [
+    {
+     "title": "Opponents with personality",
+     "text": "Bots with their own style and difficulty, each with something to say."
+    },
+    {
+     "title": "Two players, one phone",
+     "text": "Pass-and-play with an automatically flipping board."
+    },
+    {
+     "title": "Learning helpers",
+     "text": "Show legal moves and follow the advantage bar while you play."
+    },
+    {
+     "title": "Full chess rules",
+     "text": "Checkmate, threefold repetition and insufficient-material draws."
+    },
+    {
+     "title": "Save and resume",
+     "text": "Pick up an unfinished game exactly where you left it."
+    }
+   ],
+   "screenshots": [],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 20,
+   "seo": {
+    "title": "Bright Chess",
+    "description": "A friendly chess game with bot opponents that have their own personalities, from first-timer to deep thinker.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "globe-tycoon": {
+   "type": "product",
+   "id": 3,
+   "title": "Globe Tycoon",
+   "slug": "globe-tycoon",
+   "path": "/products/globe-tycoon",
+   "tagline": "Buy the world, one city at a time.",
+   "summary": "A property-trading board game set in world cities, with airlines, surprise cards and bot players.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 20,
+    "url": "/media/library/globe-tycoon-icon.png",
+    "alt": "Globe Tycoon icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 21,
+    "url": "/media/library/globe-tycoon-cover.png",
+    "alt": "Globe Tycoon app icon.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Board & card games",
+     "slug": "board-games",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Globe Tycoon is a family-friendly property-trading game. Travel the board buying cities from New York to Buenos Aires, fly with airlines, draw Surprise and World Fund cards, and try to land on the Rest Stop jackpot.</p><p>Set the number of players and the starting cash, play against bots or friends, and resume saved games later.</p>",
+   "features": [
+    {
+     "title": "World-city board",
+     "text": "Buy cities and airlines across continents and charge rent to other players."
+    },
+    {
+     "title": "Cards and jackpot",
+     "text": "Surprise and World Fund cards, plus a Rest Stop jackpot."
+    },
+    {
+     "title": "Bots and friends",
+     "text": "Mix computer and human players on one device."
+    },
+    {
+     "title": "Your rules",
+     "text": "Choose the number of players, starting cash and whether games have a round limit."
+    },
+    {
+     "title": "Save and resume",
+     "text": "Saved games continue from the start of the current turn."
+    }
+   ],
+   "screenshots": [],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 30,
+   "seo": {
+    "title": "Globe Tycoon",
+    "description": "A property-trading board game set in world cities, with airlines, surprise cards and bot players.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "pause-and-verify": {
+   "type": "product",
+   "id": 4,
+   "title": "Pause & Verify",
+   "slug": "pause-and-verify",
+   "path": "/products/pause-and-verify",
+   "tagline": "Check before you share.",
+   "summary": "A Chrome extension that checks Facebook images and videos for signs of AI generation, on your own device, before you share.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 22,
+    "url": "/media/library/pause-and-verify-icon.png",
+    "alt": "Pause & Verify icon",
+    "caption": "",
+    "width": 128,
+    "height": 128
+   },
+   "image": {
+    "id": 23,
+    "url": "/media/library/pause-and-verify-cover.png",
+    "alt": "Pause & Verify app icon beside screens from the app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Browser extensions",
+     "slug": "browser-extensions",
+     "description": ""
+    },
+    {
+     "name": "AI & automation",
+     "slug": "ai-automation",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Chrome"
+   ],
+   "description": "<p>Pause &amp; Verify adds a moment of thought before you react to or share a post. It analyses Facebook images and video frames <strong>on your device</strong> with a built-in AI-image detection model and labels them as likely, possibly or showing low signs of AI generation.</p><p>There is no account, no API key and no server: checks are stored only in your browser and deleted automatically after seven days. The detector gives a probability, not proof — it is a prompt to pause and look again.</p><p>It also includes optional focus tools: a screen-time limit, grayscale mode and switches to stop reels and stories from playing automatically.</p>",
+   "features": [
+    {
+     "title": "On-device AI detection",
+     "text": "Images and video frames are analysed locally; nothing is uploaded."
+    },
+    {
+     "title": "Clear risk levels",
+     "text": "Every check is labelled High, Medium or Low so you can decide what to share."
+    },
+    {
+     "title": "Personal dashboard",
+     "text": "Review recent checks by risk level, reactions and shares."
+    },
+    {
+     "title": "Focus tools",
+     "text": "Screen-time limit, grayscale mode and autoplay controls for reels and stories."
+    },
+    {
+     "title": "Private by design",
+     "text": "No account or tracking; data stays in your browser and expires after 7 days."
+    }
+   ],
+   "screenshots": [
+    {
+     "image": {
+      "id": 24,
+      "url": "/media/library/pause-and-verify-screen-1.png",
+      "alt": "Screenshot of Pause & Verify",
+      "caption": "",
+      "width": 400,
+      "height": 640
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 25,
+      "url": "/media/library/pause-and-verify-screen-2.png",
+      "alt": "Screenshot of Pause & Verify",
+      "caption": "",
+      "width": 400,
+      "height": 640
+     },
+     "caption": ""
+    }
+   ],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 40,
+   "seo": {
+    "title": "Pause & Verify",
+    "description": "A Chrome extension that checks Facebook images and videos for signs of AI generation, on your own device, before you share.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "pop-and-learn": {
+   "type": "product",
+   "id": 5,
+   "title": "Pop & Learn",
+   "slug": "pop-and-learn",
+   "path": "/products/pop-and-learn",
+   "tagline": "Pop balloons, learn colours, shapes, numbers and letters.",
+   "summary": "A balloon-popping learning game for young children, with spoken prompts and five game modes.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 26,
+    "url": "/media/library/pop-and-learn-icon.png",
+    "alt": "Pop & Learn icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 27,
+    "url": "/media/library/pop-and-learn-cover.png",
+    "alt": "Pop & Learn app icon beside screens from the app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Kids & learning",
+     "slug": "kids-learning",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Pop &amp; Learn turns early learning into a balloon party. A friendly voice asks children to pop the pink balloons, the triangles or the number three, and celebrates every right answer.</p><p>No ads, no in-app purchases, no internet connection and no data collected.</p>",
+   "features": [
+    {
+     "title": "Five ways to play",
+     "text": "Colors, Shapes, Numbers, Letters and a relaxing Free Pop mode."
+    },
+    {
+     "title": "Spoken prompts",
+     "text": "Voice instructions for children who are not reading yet."
+    },
+    {
+     "title": "Adjustable speed",
+     "text": "Slow, normal or fast balloons to match each child."
+    },
+    {
+     "title": "Five themes",
+     "text": "Sunny Meadow, Under the Sea, Candy Land, Outer Space and Rainbow Sky."
+    },
+    {
+     "title": "Safe for kids",
+     "text": "No ads, no in-app purchases, no internet connection and no data collected."
+    }
+   ],
+   "screenshots": [
+    {
+     "image": {
+      "id": 28,
+      "url": "/media/library/pop-and-learn-screen-1.png",
+      "alt": "Screenshot of Pop & Learn",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 29,
+      "url": "/media/library/pop-and-learn-screen-2.png",
+      "alt": "Screenshot of Pop & Learn",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 30,
+      "url": "/media/library/pop-and-learn-screen-3.png",
+      "alt": "Screenshot of Pop & Learn",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    }
+   ],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 50,
+   "seo": {
+    "title": "Pop & Learn",
+    "description": "A balloon-popping learning game for young children, with spoken prompts and five game modes.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "hungry-monsters": {
+   "type": "product",
+   "id": 6,
+   "title": "Hungry Monsters",
+   "slug": "hungry-monsters",
+   "path": "/products/hungry-monsters",
+   "tagline": "Feed the monsters, learn as you play.",
+   "summary": "A drag-and-feed learning game where children sort snacks by colour, shape, count and size.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 31,
+    "url": "/media/library/hungry-monsters-icon.png",
+    "alt": "Hungry Monsters icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 32,
+    "url": "/media/library/hungry-monsters-cover.png",
+    "alt": "Hungry Monsters app icon beside screens from the app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Kids & learning",
+     "slug": "kids-learning",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>The monsters are hungry, and picky. Children drag the right snack to the right monster: the purple cake, the round cookie, three strawberries or the biggest donut.</p><p>No ads, no in-app purchases, no internet connection and no data collected.</p>",
+   "features": [
+    {
+     "title": "Four learning games",
+     "text": "Colors, Shapes, Counting and Sizes."
+    },
+    {
+     "title": "Grows with your child",
+     "text": "Feed two monsters on Easy or three on Normal, with optional helper hints."
+    },
+    {
+     "title": "Dress-up hats",
+     "text": "Party hats, bows, crowns and more for the monsters."
+    },
+    {
+     "title": "Five themes",
+     "text": "Sunny Park, Beach Day, Candy Land, Snowy Hills and Jungle Fun."
+    },
+    {
+     "title": "Safe for kids",
+     "text": "No ads, no in-app purchases, no internet connection and no data collected."
+    }
+   ],
+   "screenshots": [
+    {
+     "image": {
+      "id": 33,
+      "url": "/media/library/hungry-monsters-screen-1.png",
+      "alt": "Screenshot of Hungry Monsters",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 34,
+      "url": "/media/library/hungry-monsters-screen-2.png",
+      "alt": "Screenshot of Hungry Monsters",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 35,
+      "url": "/media/library/hungry-monsters-screen-3.png",
+      "alt": "Screenshot of Hungry Monsters",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    }
+   ],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": true,
+   "display_order": 60,
+   "seo": {
+    "title": "Hungry Monsters",
+    "description": "A drag-and-feed learning game where children sort snacks by colour, shape, count and size.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "starry-dots": {
+   "type": "product",
+   "id": 7,
+   "title": "Starry Dots",
+   "slug": "starry-dots",
+   "path": "/products/starry-dots",
+   "tagline": "Connect the stars to reveal a picture.",
+   "summary": "A connect-the-dots game for young children that practises counting and the alphabet.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 36,
+    "url": "/media/library/starry-dots-icon.png",
+    "alt": "Starry Dots icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 37,
+    "url": "/media/library/starry-dots-cover.png",
+    "alt": "Starry Dots app icon beside screens from the app.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Kids & learning",
+     "slug": "kids-learning",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Tap the stars in order to draw a rocket, a whale, a butterfly or a dinosaur. Dots can be labelled with numbers or letters, so the same game practises counting and the alphabet. Finished pictures are collected in a personal album.</p><p>No ads, no in-app purchases, no internet connection and no data collected.</p>",
+   "features": [
+    {
+     "title": "Numbers or letters",
+     "text": "Label the dots 1-2-3 or A-B-C."
+    },
+    {
+     "title": "Picture album",
+     "text": "Every finished drawing is saved to My Album."
+    },
+    {
+     "title": "Helper hints",
+     "text": "Gentle hints show the next dot when a child is stuck."
+    },
+    {
+     "title": "Five themes",
+     "text": "Starry Night, Sunny Sky, Candy Clouds, Aurora and Chalkboard."
+    },
+    {
+     "title": "Safe for kids",
+     "text": "No ads, no in-app purchases, no internet connection and no data collected."
+    }
+   ],
+   "screenshots": [
+    {
+     "image": {
+      "id": 38,
+      "url": "/media/library/starry-dots-screen-1.png",
+      "alt": "Screenshot of Starry Dots",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    },
+    {
+     "image": {
+      "id": 39,
+      "url": "/media/library/starry-dots-screen-2.png",
+      "alt": "Screenshot of Starry Dots",
+      "caption": "",
+      "width": 390,
+      "height": 844
+     },
+     "caption": ""
+    }
+   ],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": false,
+   "display_order": 70,
+   "seo": {
+    "title": "Starry Dots",
+    "description": "A connect-the-dots game for young children that practises counting and the alphabet.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "color-splash-kids": {
+   "type": "product",
+   "id": 8,
+   "title": "Color Splash Kids",
+   "slug": "color-splash-kids",
+   "path": "/products/color-splash-kids",
+   "tagline": "Tap to colour, save your art.",
+   "summary": "A colouring app for children: tap to fill pictures, earn stars and keep favourites in a gallery.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 40,
+    "url": "/media/library/color-splash-kids-icon.png",
+    "alt": "Color Splash Kids icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 41,
+    "url": "/media/library/color-splash-kids-cover.png",
+    "alt": "Color Splash Kids app icon.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Kids & learning",
+     "slug": "kids-learning",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>Color Splash Kids is a simple, cheerful colouring book. Children pick a picture, tap to fill it with colour and are rewarded with stars, confetti and bubbles. Favourite pictures are saved to My Art.</p><p>Settings and outside links sit behind a grown-ups gate.</p>",
+   "features": [
+    {
+     "title": "Tap-to-fill colouring",
+     "text": "Easy for small hands, no precise drawing needed."
+    },
+    {
+     "title": "My Art gallery",
+     "text": "Save finished pictures and come back to them later."
+    },
+    {
+     "title": "Stars and celebrations",
+     "text": "Earn stars with confetti and bubbles for finished pictures."
+    },
+    {
+     "title": "Grown-ups gate",
+     "text": "Settings, links and progress reset are protected from little fingers."
+    },
+    {
+     "title": "Sound settings",
+     "text": "Separate controls for music, sound effects and vibration."
+    }
+   ],
+   "screenshots": [],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": false,
+   "display_order": 80,
+   "seo": {
+    "title": "Color Splash Kids",
+    "description": "A colouring app for children: tap to fill pictures, earn stars and keep favourites in a gallery.",
+    "image": null,
+    "noindex": false
+   }
+  },
+  "flipquest": {
+   "type": "product",
+   "id": 9,
+   "title": "FlipQuest",
+   "slug": "flipquest",
+   "path": "/products/flipquest",
+   "tagline": "A memory-match adventure.",
+   "summary": "A memory card game for ages 9–12 with a level map, collectable card packs and a two-player duel mode.",
+   "status": "coming_soon",
+   "status_label": "Coming soon",
+   "is_concept": false,
+   "icon": {
+    "id": 42,
+    "url": "/media/library/flipquest-icon.png",
+    "alt": "FlipQuest icon",
+    "caption": "",
+    "width": 512,
+    "height": 512
+   },
+   "image": {
+    "id": 43,
+    "url": "/media/library/flipquest-cover.png",
+    "alt": "FlipQuest app icon.",
+    "caption": "",
+    "width": 1600,
+    "height": 1000
+   },
+   "categories": [
+    {
+     "name": "Android games",
+     "slug": "android-games",
+     "description": ""
+    },
+    {
+     "name": "Board & card games",
+     "slug": "board-games",
+     "description": ""
+    }
+   ],
+   "platforms": [
+    "Android"
+   ],
+   "description": "<p>FlipQuest turns the classic memory game into a journey. Clear levels on the map to earn stars and coins, unlock new card packs, and challenge a friend in Duel mode: find a pair and you go again.</p>",
+   "features": [
+    {
+     "title": "Level map",
+     "text": "Progress through levels and collect stars as the boards grow."
+    },
+    {
+     "title": "Card packs",
+     "text": "Unlock new themed packs with the coins you earn."
+    },
+    {
+     "title": "Duel mode",
+     "text": "Two players take turns on one device."
+    },
+    {
+     "title": "Records",
+     "text": "Beat your best results on every level."
+    }
+   ],
+   "screenshots": [],
+   "links": [],
+   "pricing_note": "",
+   "is_featured": false,
+   "display_order": 90,
+   "seo": {
+    "title": "FlipQuest",
+    "description": "A memory card game for ages 9–12 with a level map, collectable card packs and a two-player duel mode.",
+    "image": null,
+    "noindex": false
+   }
+  }
+ },
+ "service_list": {
+  "results": [
+   {
+    "type": "service",
+    "id": 1,
+    "title": "Android & iOS apps",
+    "slug": "android-ios-apps",
+    "path": "/services/android-ios-apps",
+    "summary": "Native and cross-platform mobile apps — designed for real devices, built for the app stores and looked after once they are live.",
+    "image": {
+     "id": 5,
+     "url": "/media/library/illustration-mobile.png",
+     "alt": "Illustration of two phones showing a mobile app's home screen.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "android-apps",
+     "ios-apps"
+    ],
+    "technologies": [
+     "Kotlin",
+     "Jetpack Compose",
+     "Swift",
+     "SwiftUI",
+     "Flutter",
+     "React Native",
+     "Firebase"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 7,
+    "title": "AI chatbots, RAG & automation",
+    "slug": "ai-chatbots-automation",
+    "path": "/services/ai-chatbots-automation",
+    "summary": "AI chatbots and assistants that answer from your own documents, plus automations that take repetitive work off your team's plate.",
+    "image": {
+     "id": 11,
+     "url": "/media/library/illustration-ai.png",
+     "alt": "Illustration of a chat window where an AI assistant answers with suggested sources.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "ai-automation"
+    ],
+    "technologies": [
+     "Python",
+     "OpenAI and Anthropic APIs",
+     "open-source models",
+     "vector databases",
+     "n8n",
+     "Django"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 2,
+    "title": "Android games",
+    "slug": "android-games",
+    "path": "/services/android-games",
+    "summary": "Casual and mid-core Android games with tight controls, readable art and the plumbing a live game needs.",
+    "image": {
+     "id": 6,
+     "url": "/media/library/illustration-game.png",
+     "alt": "Illustration of a phone showing a colourful mobile game with a progress bar.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "android-games"
+    ],
+    "technologies": [
+     "Unity",
+     "C#",
+     "Godot",
+     "Google Play Games Services",
+     "Firebase"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 3,
+    "title": "SaaS products",
+    "slug": "saas-products",
+    "path": "/services/saas-products",
+    "summary": "Web applications people subscribe to: sign-up, billing, dashboards and the admin tools that keep a SaaS business running.",
+    "image": {
+     "id": 7,
+     "url": "/media/library/illustration-saas.png",
+     "alt": "Illustration of a SaaS web dashboard with summary cards and a bar chart.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "saas"
+    ],
+    "technologies": [
+     "TypeScript",
+     "React",
+     "Next.js",
+     "Python",
+     "Django",
+     "PostgreSQL",
+     "Stripe"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 8,
+    "title": "Websites",
+    "slug": "websites",
+    "path": "/services/websites",
+    "summary": "Fast, well-designed websites for businesses — easy to update, found by search engines and built to turn visitors into enquiries.",
+    "image": {
+     "id": 12,
+     "url": "/media/library/illustration-website.png",
+     "alt": "Illustration of a business website with a headline, a button and feature cards.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "websites"
+    ],
+    "technologies": [
+     "Next.js",
+     "React",
+     "Tailwind CSS",
+     "Django",
+     "WordPress",
+     "Shopify"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 4,
+    "title": "ERP solutions",
+    "slug": "erp-solutions",
+    "path": "/services/erp-solutions",
+    "summary": "Inventory, sales, purchasing, HR and accounting workflows shaped around how your business actually operates.",
+    "image": {
+     "id": 8,
+     "url": "/media/library/illustration-erp.png",
+     "alt": "Illustration of a business system showing a table of records with status labels.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "erp"
+    ],
+    "technologies": [
+     "Python",
+     "Django",
+     "Odoo",
+     "PostgreSQL",
+     "REST APIs"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 5,
+    "title": "Custom software",
+    "slug": "custom-software",
+    "path": "/services/custom-software",
+    "summary": "Internal tools, integrations and automation for the problems off-the-shelf products do not fit.",
+    "image": {
+     "id": 9,
+     "url": "/media/library/illustration-custom.png",
+     "alt": "Illustration of a code editor next to a phone running an app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "custom-software"
+    ],
+    "technologies": [
+     "Python",
+     "TypeScript",
+     "Node.js",
+     "PostgreSQL",
+     "Docker"
+    ]
+   },
+   {
+    "type": "service",
+    "id": 6,
+    "title": "Browser extensions",
+    "slug": "browser-extensions",
+    "path": "/services/browser-extensions",
+    "summary": "Chrome, Firefox and Edge extensions that add focused features to the browser people already work in.",
+    "image": {
+     "id": 10,
+     "url": "/media/library/illustration-extension.png",
+     "alt": "Illustration of a browser with an extension popup open over the page.",
+     "caption": "",
+     "width": 1600,
+     "height": 1100
+    },
+    "categories": [
+     "browser-extensions"
+    ],
+    "technologies": [
+     "TypeScript",
+     "Manifest V3",
+     "WebExtensions API",
+     "React"
+    ]
+   }
+  ]
+ },
+ "project_list": {
+  "categories": [],
+  "active_category": null,
+  "results": []
+ },
+ "product_list": {
+  "categories": [
+   {
+    "name": "Android games",
+    "slug": "android-games",
+    "description": ""
+   },
+   {
+    "name": "Browser extensions",
+    "slug": "browser-extensions",
+    "description": ""
+   },
+   {
+    "name": "Kids & learning",
+    "slug": "kids-learning",
+    "description": ""
+   },
+   {
+    "name": "Board & card games",
+    "slug": "board-games",
+    "description": ""
+   },
+   {
+    "name": "AI & automation",
+    "slug": "ai-automation",
+    "description": ""
+   }
+  ],
+  "active_category": null,
+  "results": [
+   {
+    "type": "product",
+    "id": 1,
+    "title": "Ludo Blitz",
+    "slug": "ludo-blitz",
+    "path": "/products/ludo-blitz",
+    "summary": "Ludo for one to four players, against smart bots or friends on one phone, with a power-up Blitz mode.",
+    "image": {
+     "id": 14,
+     "url": "/media/library/ludo-blitz-cover.png",
+     "alt": "Ludo Blitz app icon beside screens from the app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 13,
+     "url": "/media/library/ludo-blitz-icon.png",
+     "alt": "Ludo Blitz icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Classic Ludo, plus a faster Blitz mode.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Board & card games",
+      "slug": "board-games",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 2,
+    "title": "Bright Chess",
+    "slug": "bright-chess",
+    "path": "/products/bright-chess",
+    "summary": "A friendly chess game with bot opponents that have their own personalities, from first-timer to deep thinker.",
+    "image": {
+     "id": 19,
+     "url": "/media/library/bright-chess-cover.png",
+     "alt": "Bright Chess app icon.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 18,
+     "url": "/media/library/bright-chess-icon.png",
+     "alt": "Bright Chess icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Chess with personality.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Board & card games",
+      "slug": "board-games",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 3,
+    "title": "Globe Tycoon",
+    "slug": "globe-tycoon",
+    "path": "/products/globe-tycoon",
+    "summary": "A property-trading board game set in world cities, with airlines, surprise cards and bot players.",
+    "image": {
+     "id": 21,
+     "url": "/media/library/globe-tycoon-cover.png",
+     "alt": "Globe Tycoon app icon.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 20,
+     "url": "/media/library/globe-tycoon-icon.png",
+     "alt": "Globe Tycoon icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Buy the world, one city at a time.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Board & card games",
+      "slug": "board-games",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 4,
+    "title": "Pause & Verify",
+    "slug": "pause-and-verify",
+    "path": "/products/pause-and-verify",
+    "summary": "A Chrome extension that checks Facebook images and videos for signs of AI generation, on your own device, before you share.",
+    "image": {
+     "id": 23,
+     "url": "/media/library/pause-and-verify-cover.png",
+     "alt": "Pause & Verify app icon beside screens from the app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 22,
+     "url": "/media/library/pause-and-verify-icon.png",
+     "alt": "Pause & Verify icon",
+     "caption": "",
+     "width": 128,
+     "height": 128
+    },
+    "tagline": "Check before you share.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Browser extensions",
+      "slug": "browser-extensions",
+      "description": ""
+     },
+     {
+      "name": "AI & automation",
+      "slug": "ai-automation",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Chrome"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 5,
+    "title": "Pop & Learn",
+    "slug": "pop-and-learn",
+    "path": "/products/pop-and-learn",
+    "summary": "A balloon-popping learning game for young children, with spoken prompts and five game modes.",
+    "image": {
+     "id": 27,
+     "url": "/media/library/pop-and-learn-cover.png",
+     "alt": "Pop & Learn app icon beside screens from the app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 26,
+     "url": "/media/library/pop-and-learn-icon.png",
+     "alt": "Pop & Learn icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Pop balloons, learn colours, shapes, numbers and letters.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Kids & learning",
+      "slug": "kids-learning",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 6,
+    "title": "Hungry Monsters",
+    "slug": "hungry-monsters",
+    "path": "/products/hungry-monsters",
+    "summary": "A drag-and-feed learning game where children sort snacks by colour, shape, count and size.",
+    "image": {
+     "id": 32,
+     "url": "/media/library/hungry-monsters-cover.png",
+     "alt": "Hungry Monsters app icon beside screens from the app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 31,
+     "url": "/media/library/hungry-monsters-icon.png",
+     "alt": "Hungry Monsters icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Feed the monsters, learn as you play.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Kids & learning",
+      "slug": "kids-learning",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 7,
+    "title": "Starry Dots",
+    "slug": "starry-dots",
+    "path": "/products/starry-dots",
+    "summary": "A connect-the-dots game for young children that practises counting and the alphabet.",
+    "image": {
+     "id": 37,
+     "url": "/media/library/starry-dots-cover.png",
+     "alt": "Starry Dots app icon beside screens from the app.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 36,
+     "url": "/media/library/starry-dots-icon.png",
+     "alt": "Starry Dots icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Connect the stars to reveal a picture.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Kids & learning",
+      "slug": "kids-learning",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 8,
+    "title": "Color Splash Kids",
+    "slug": "color-splash-kids",
+    "path": "/products/color-splash-kids",
+    "summary": "A colouring app for children: tap to fill pictures, earn stars and keep favourites in a gallery.",
+    "image": {
+     "id": 41,
+     "url": "/media/library/color-splash-kids-cover.png",
+     "alt": "Color Splash Kids app icon.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 40,
+     "url": "/media/library/color-splash-kids-icon.png",
+     "alt": "Color Splash Kids icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "Tap to colour, save your art.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Kids & learning",
+      "slug": "kids-learning",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   },
+   {
+    "type": "product",
+    "id": 9,
+    "title": "FlipQuest",
+    "slug": "flipquest",
+    "path": "/products/flipquest",
+    "summary": "A memory card game for ages 9–12 with a level map, collectable card packs and a two-player duel mode.",
+    "image": {
+     "id": 43,
+     "url": "/media/library/flipquest-cover.png",
+     "alt": "FlipQuest app icon.",
+     "caption": "",
+     "width": 1600,
+     "height": 1000
+    },
+    "icon": {
+     "id": 42,
+     "url": "/media/library/flipquest-icon.png",
+     "alt": "FlipQuest icon",
+     "caption": "",
+     "width": 512,
+     "height": 512
+    },
+    "tagline": "A memory-match adventure.",
+    "is_concept": false,
+    "categories": [
+     {
+      "name": "Android games",
+      "slug": "android-games",
+      "description": ""
+     },
+     {
+      "name": "Board & card games",
+      "slug": "board-games",
+      "description": ""
+     }
+    ],
+    "platforms": [
+     "Android"
+    ],
+    "status": "coming_soon",
+    "status_label": "Coming soon"
+   }
+  ]
+ },
+ "sitemap": {
+  "results": [
+   {
+    "path": "/about",
+    "lastmod": "2026-11-30T17:32:47.381306+00:00"
+   },
+   {
+    "path": "/contact",
+    "lastmod": "2026-11-30T17:32:47.389300+00:00"
+   },
+   {
+    "path": "/",
+    "lastmod": "2026-11-30T17:32:47.346982+00:00"
+   },
+   {
+    "path": "/products",
+    "lastmod": "2026-11-30T17:32:47.367642+00:00"
+   },
+   {
+    "path": "/services",
+    "lastmod": "2026-11-30T17:32:47.354494+00:00"
+   },
+   {
+    "path": "/work",
+    "lastmod": "2026-11-30T17:32:47.361893+00:00"
+   },
+   {
+    "path": "/services/android-ios-apps",
+    "lastmod": "2026-11-30T17:32:06.986687+00:00"
+   },
+   {
+    "path": "/services/ai-chatbots-automation",
+    "lastmod": "2026-11-30T17:32:20.190781+00:00"
+   },
+   {
+    "path": "/services/android-games",
+    "lastmod": "2026-11-30T17:32:09.008118+00:00"
+   },
+   {
+    "path": "/services/saas-products",
+    "lastmod": "2026-11-30T17:32:10.834525+00:00"
+   },
+   {
+    "path": "/services/websites",
+    "lastmod": "2026-11-30T17:32:22.302207+00:00"
+   },
+   {
+    "path": "/services/erp-solutions",
+    "lastmod": "2026-11-30T17:32:12.543282+00:00"
+   },
+   {
+    "path": "/services/custom-software",
+    "lastmod": "2026-11-30T17:32:15.006817+00:00"
+   },
+   {
+    "path": "/services/browser-extensions",
+    "lastmod": "2026-11-30T17:32:17.648436+00:00"
+   },
+   {
+    "path": "/products/ludo-blitz",
+    "lastmod": "2026-11-30T17:32:25.859603+00:00"
+   },
+   {
+    "path": "/products/bright-chess",
+    "lastmod": "2026-11-30T17:32:27.920621+00:00"
+   },
+   {
+    "path": "/products/globe-tycoon",
+    "lastmod": "2026-11-30T17:32:30.089939+00:00"
+   },
+   {
+    "path": "/products/pause-and-verify",
+    "lastmod": "2026-11-30T17:32:33.046923+00:00"
+   },
+   {
+    "path": "/products/pop-and-learn",
+    "lastmod": "2026-11-30T17:32:36.403474+00:00"
+   },
+   {
+    "path": "/products/hungry-monsters",
+    "lastmod": "2026-11-30T17:32:39.731965+00:00"
+   },
+   {
+    "path": "/products/starry-dots",
+    "lastmod": "2026-11-30T17:32:43.131234+00:00"
+   },
+   {
+    "path": "/products/color-splash-kids",
+    "lastmod": "2026-11-30T17:32:45.257440+00:00"
+   },
+   {
+    "path": "/products/flipquest",
+    "lastmod": "2026-11-30T17:32:47.323120+00:00"
+   }
+  ]
+ }
+}

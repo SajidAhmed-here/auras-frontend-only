@@ -1,0 +1,389 @@
+@import "tailwindcss";
+
+:root {
+  /* Overridden at runtime by the brand accent from the CMS (validated for contrast). */
+  --accent: #5b3fd3;
+}
+
+@theme inline {
+  --color-paper: #f6f2ea;
+  --color-paper-deep: #ede6da;
+  --color-card: #fffdf9;
+  --color-ink: #17131f;
+  --color-ink-soft: #3f3948;
+  --color-muted: #625b6c;
+  --color-line: #ddd4c5;
+  --color-accent: var(--accent);
+  --color-accent-soft: color-mix(in srgb, var(--accent) 12%, #ffffff);
+  --color-lime: #c9f25a;
+  --color-on-ink: #f6f2ea;
+  --color-on-ink-muted: #c4bccd;
+
+  --font-display: var(--font-unbounded), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    font-weight: 700;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .tone-ink :focus-visible {
+    outline-color: var(--color-lime);
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-ink-soft);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 2px;
+    background: var(--color-accent);
+    flex: none;
+  }
+  .tone-ink .eyebrow {
+    color: var(--color-on-ink-muted);
+  }
+  .tone-ink .eyebrow::before {
+    background: var(--color-lime);
+  }
+
+  /* Rich text from the CMS (sanitised server-side). */
+  .rich {
+    max-width: 68ch;
+    color: var(--color-ink-soft);
+  }
+  .rich > * + * {
+    margin-top: 1em;
+  }
+  .rich h2 {
+    font-size: 1.6rem;
+    color: var(--color-ink);
+    margin-top: 1.6em;
+  }
+  .rich h3 {
+    font-size: 1.25rem;
+    color: var(--color-ink);
+    margin-top: 1.4em;
+  }
+  .rich a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .rich a:hover {
+    text-decoration-thickness: 2px;
+  }
+  .rich ul,
+  .rich ol {
+    padding-left: 1.25rem;
+  }
+  .rich ul {
+    list-style: disc;
+  }
+  .rich ol {
+    list-style: decimal;
+  }
+  .rich li + li {
+    margin-top: 0.35em;
+  }
+  .rich li::marker {
+    color: var(--color-accent);
+  }
+  .rich blockquote {
+    border-left: 3px solid var(--color-accent);
+    padding-left: 1rem;
+    font-style: italic;
+  }
+  .rich strong {
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+  .rich-lg {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  .tone-ink .rich {
+    color: var(--color-on-ink-muted);
+  }
+  .tone-ink .rich strong,
+  .tone-ink .rich h2,
+  .tone-ink .rich h3 {
+    color: var(--color-on-ink);
+  }
+  .tone-ink .rich a {
+    color: var(--color-lime);
+  }
+
+  .link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.2s;
+  }
+  .link-arrow:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------ motion
+   Everything below is decorative. It is disabled for visitors who prefer
+   reduced motion, and content stays visible when JavaScript is unavailable
+   (reveal styles only apply once <html> gets the .reveal-ready class). */
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(-0.6deg);
+  }
+}
+@keyframes aura-drift {
+  0% {
+    transform: translate3d(-6%, -4%, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(6%, 5%, 0) scale(1.12) rotate(25deg);
+  }
+  100% {
+    transform: translate3d(-6%, -4%, 0) scale(1) rotate(0deg);
+  }
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes word-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.45em);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: blur(0);
+  }
+}
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(-8deg) scale(1.06);
+  }
+  60% {
+    transform: rotate(6deg) scale(1.06);
+  }
+}
+
+@layer components {
+  /* Scroll reveal */
+  [data-reveal] {
+    transition:
+      opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+      transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: calc(var(--i, 0) * 70ms);
+  }
+  .reveal-ready [data-reveal]:not(.is-revealed) {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+
+  /* Hero headline: words rise in one after another */
+  .hero-word {
+    display: inline-block;
+    animation: word-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 60ms + 80ms);
+  }
+  .hero-fade {
+    animation: word-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: var(--d, 0.45s);
+  }
+
+  /* Drifting brand glow behind the hero */
+  .aura {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(70px);
+    opacity: 0.55;
+    animation: aura-drift 18s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .float-slow {
+    animation: float 7s ease-in-out infinite;
+  }
+
+  /* Marquee band */
+  .marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 38s linear infinite;
+  }
+  .marquee-wrap:hover .marquee,
+  .marquee-wrap:focus-within .marquee {
+    animation-play-state: paused;
+  }
+
+  /* Hover sweep for list rows */
+  .row-sweep {
+    position: relative;
+    isolation: isolate;
+  }
+  .row-sweep::before {
+    content: "";
+    position: absolute;
+    inset: 0 -1rem;
+    z-index: -1;
+    border-radius: 1rem;
+    background: var(--color-accent-soft);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .row-sweep:hover::before,
+  .row-sweep:focus-within::before {
+    transform: scaleX(1);
+  }
+
+  .lift {
+    transition:
+      transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+      box-shadow 0.35s;
+  }
+  .lift:hover,
+  .lift:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 48px -28px rgba(23, 19, 31, 0.45);
+  }
+
+  .logo-mark:hover img,
+  .logo-mark:focus-visible img {
+    animation: wiggle 0.6s ease-in-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready [data-reveal]:not(.is-revealed) {
+    opacity: 1;
+    transform: none;
+  }
+  .hero-word,
+  .hero-fade,
+  .aura,
+  .float-slow,
+  .marquee {
+    animation: none !important;
+  }
+  .marquee {
+    flex-wrap: wrap;
+    width: auto;
+  }
+  .marquee [data-duplicate] {
+    display: none;
+  }
+  .lift:hover {
+    transform: none;
+  }
+}
+
+@keyframes header-shadow {
+  to {
+    box-shadow: 0 12px 32px -24px rgba(23, 19, 31, 0.45);
+  }
+}
+@supports (animation-timeline: scroll()) {
+  .site-header {
+    animation: header-shadow linear both;
+    animation-timeline: scroll();
+    animation-range: 0 120px;
+  }
+}
